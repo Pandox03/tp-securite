@@ -1,6 +1,6 @@
 # Compte rendu : faire de LogiAI un package (Atelier 6)
 
-**Noms :** ............................  **Groupe :** ........
+**Noms :** Imad Guidouh  **Groupe :** ........
 
 ## Étape 1 — Constater le problème
 - Avant installation : `import logiai` marche dans le dossier du projet, et échoue (`ModuleNotFoundError`) depuis le dossier parent.
@@ -26,5 +26,6 @@
   - `/app` contient `data`, `models`, `web`, `requirements.txt`, mais pas le dossier source `logiai/`.
 
 ## Lien de la pull request
-https://github.com/Pandox03/tp-securite/pull/1
-*(mettre à jour après ouverture de la PR sur la branche `tp6`)*
+https://github.com/Pandox03/tp-securite/pull/1 (fusionnée)
+Dépôt : https://github.com/Pandox03/tp-securite
+Tag : `tp6`
